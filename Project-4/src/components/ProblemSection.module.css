@@ -1,0 +1,91 @@
+.section {
+  padding: 4rem 2rem;
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+
+.inner {
+  max-width: var(--col);
+  border-top: 1px solid var(--border);
+  padding-top: 2rem;
+}
+
+.sectionLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin-bottom: 2rem;
+}
+
+.body p {
+  color: var(--ink-muted);
+  font-weight: 300;
+  margin-bottom: 1.25rem;
+  font-size: 1.05rem;
+}
+
+.body p em {
+  color: var(--ink);
+  font-style: italic;
+}
+
+.pullquote {
+  margin: 2.5rem 0;
+  padding: 1.5rem 2rem;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-light);
+  border-radius: 0 4px 4px 0;
+}
+
+.pullquote p {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-style: italic;
+  color: var(--ink) !important;
+  line-height: 1.5;
+  margin-bottom: 0.75rem !important;
+}
+
+.pullquote cite {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-faint);
+  font-style: normal;
+}
+
+.highlight {
+  display: flex;
+  gap: 1rem;
+  background: var(--paper-warm);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1.25rem;
+  margin-top: 1.5rem;
+  font-size: 14px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+.highlight strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.highlightIcon {
+  font-size: 18px;
+  color: var(--accent);
+  flex-shrink: 0;
+  margin-top: 2px;
+}

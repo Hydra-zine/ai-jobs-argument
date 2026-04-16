@@ -1,0 +1,81 @@
+.section {
+  padding: 4rem 2rem;
+  max-width: var(--max-w);
+  margin: 0 auto;
+}
+
+.inner {
+  border-top: 1px solid var(--border);
+  padding-top: 2rem;
+}
+
+.sectionLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+  margin-bottom: 0.5rem;
+}
+
+.note {
+  font-size: 13px;
+  color: var(--ink-muted);
+  margin-bottom: 2rem;
+  font-weight: 300;
+}
+
+.list {
+  list-style: none;
+  counter-reset: sources;
+}
+
+.item {
+  counter-increment: sources;
+  font-size: 13px;
+  color: var(--ink-muted);
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border);
+  line-height: 1.6;
+  padding-left: 2.5rem;
+  position: relative;
+}
+
+.item::before {
+  content: counter(sources);
+  position: absolute;
+  left: 0;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-faint);
+  top: 0.85rem;
+  width: 1.75rem;
+  text-align: right;
+}
+
+.itemAuthor {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.itemTitle {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.itemTitle:hover {
+  text-decoration: underline;
+}
+
+.itemMeta {
+  color: var(--ink-faint);
+}
